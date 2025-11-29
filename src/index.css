@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Dark trading terminal theme */
+    --background: 220 15% 8%;
+    --foreground: 220 10% 92%;
+
+    --card: 220 15% 11%;
+    --card-foreground: 220 10% 92%;
+
+    --popover: 220 15% 11%;
+    --popover-foreground: 220 10% 92%;
+
+    /* Buy/Long - Green */
+    --primary: 142 76% 45%;
+    --primary-foreground: 220 15% 8%;
+
+    /* Sell/Short - Red */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 220 10% 98%;
+
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 220 10% 92%;
+
+    --muted: 220 15% 18%;
+    --muted-foreground: 220 10% 60%;
+
+    /* Accent - Blue for highlights */
+    --accent: 217 91% 60%;
+    --accent-foreground: 220 15% 8%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 15%;
+    --ring: 142 76% 45%;
+
+    --radius: 0.5rem;
+
+    /* Chart colors */
+    --chart-green: 142 76% 45%;
+    --chart-red: 0 72% 51%;
+    --chart-blue: 217 91% 60%;
+    --chart-yellow: 45 93% 47%;
+    --chart-purple: 271 81% 56%;
+    
+    /* Status colors */
+    --success: 142 76% 45%;
+    --warning: 45 93% 47%;
+    --error: 0 72% 51%;
+    
+    /* Data display */
+    --price-up: 142 76% 45%;
+    --price-down: 0 72% 51%;
+    --price-neutral: 220 10% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
+  /* Monospace for numbers and data */
+  .font-mono {
+    font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+  }
+  
+  /* Smooth transitions */
+  * {
+    @apply transition-colors duration-200;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
